@@ -1,4 +1,4 @@
-# SOL Tomorrow: The Sharpest One-Line Call
+# sol-tomorrow-squeeze-20261209
 
 Entry for the make.fun bounty: https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4
 
